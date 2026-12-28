@@ -11,8 +11,10 @@ Ask about your Canadian taxes in plain words. Claude asks a few short questions,
 ## How to start
 
 1. Add the plugin.
-2. Connect Mintfile when Claude shows it under the plugin's connectors. There is no Mintfile account and no sign-in.
-3. Ask a question.
+2. Choose **Finish setup**, open Mintfile under the plugin's connectors, and add or connect it. The plugin can't work out figures until this is done. There is no Mintfile account and no sign-in.
+3. Choose **Try in chat**, or ask a tax question in any new chat. You don't need to pick the plugin each time.
+
+Claude may ask if it can use Mintfile. Choose allow to get your answer.
 
 ## What it covers
 
@@ -26,6 +28,6 @@ When Claude uses a Mintfile tool, it sends the details needed for that answer, s
 
 - Privacy: https://mintfile.ca/privacy
 - Terms: https://mintfile.ca/terms
-- Help: hello@mintfile.ca
+- Help: https://mintfile.ca/contact or hello@mintfile.ca
 
 Mintfile is not affiliated with the Canada Revenue Agency or with the makers of the apps it works in.
