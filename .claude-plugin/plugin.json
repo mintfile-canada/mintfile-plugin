@@ -1,7 +1,7 @@
 {
   "name": "mintfile",
   "displayName": "Mintfile: Canadian Tax",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Canadian tax help in plain words: a tax check-up, a self-employed year-end and the credits you may be missing, with figures from Mintfile and their official sources.",
   "author": {
     "name": "Mintfile Canada",

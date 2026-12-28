@@ -28,7 +28,7 @@ Then list, in short points:
 - up to three credits or deductions that may apply
 - the next date that matters, from `key_dates`
 
-Keep it short enough to read on a phone. Don't list what each credit saved unless they ask. End with one useful next step, and the link the tool gives to continue on mintfile.ca.
+Keep it short enough to read on a phone. Don't list what each credit saved unless they ask. End with one useful next step, and the link the tool gives to continue in Mintfile.
 
 ## Rules for every answer
 
